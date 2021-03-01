@@ -8,7 +8,7 @@
 * Users will be able to assign properties to all members of a particular roster using specific values and any number of checkboxes to indicate true/false values.
 * Users will be able to add notes to a roster if they wish.
 
-# Roster_Members
+# Roster Members
 * Users will be able to create, edit, and roster members.
 * Users will be able to assign potential members of a roster to any roster that they have created.
 * Users will be able to assign properties to all members of a particular roster using specific values and any number of checkboxes to indicate true/false values.
