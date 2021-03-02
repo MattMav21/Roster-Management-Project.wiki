@@ -1,11 +1,14 @@
 # Roster Members
 * Users can create, edit, and delete roster members.
+  * **The ONLY way for a user to delete a member from the database entirely is if they delete them in the "Member's" page**
 * Users can assign roster members to a roster.
   * People can be assigned to multiple rosters simultaneously.
 * Users can add properties to each member of the roster (these are checkboxes)
 
 # Rosters
 * Users can create, edit, and delete rosters for grouping people together.
+  * "Members" will **NOT** be deleted from the database if they are removed from a roster or are not assigned to a roster.
+  * See above for how to delete a user from the database entirely.
 * Users can add members in their database to these rosters.
   * Rosters are not required to have members in them.
 
