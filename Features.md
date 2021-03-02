@@ -1,0 +1,15 @@
+# Roster Members
+* Users can create, edit, and delete roster members.
+* Users can assign roster members to a roster.
+  * People can be assigned to multiple rosters simultaneously.
+* Users can add properties to each member of the roster (these are checkboxes)
+
+# Rosters
+* Users can create, edit, and delete rosters for grouping people together.
+* Users can add members in their database to these rosters.
+  * Rosters are not required to have members in them.
+
+# Properties
+* Users can utilize checkbox input to give members in their database specific "properties"
+  * Example: A user can have a "Nightshift" property checked indicating that they are a nightshift worker.
+  * These Properties are denoted by True/False values depending on whether or not the user has checked their property checkbox.
