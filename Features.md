@@ -13,3 +13,6 @@
 * Users can utilize checkbox input to give members in their database specific "properties"
   * Example: A user can have a "Nightshift" property checked indicating that they are a nightshift worker.
   * These Properties are denoted by True/False values depending on whether or not the user has checked their property checkbox.
+
+# Search
+* Users will be able to search their database for a specific member via the roster member's name or property.
